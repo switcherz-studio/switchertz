@@ -1,3 +1,4 @@
+<img width="1024" height="1024" alt="logo" src="https://github.com/user-attachments/assets/a89c2ea2-9217-4bd1-80dd-7ead5376bfb1" />
 # switchertz
 A simple spotify-discord switch whit ctrl+i. 
 HOW TO USE:
