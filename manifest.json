@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Spotify + Discord Viewer",
+  "version": "2.0",
+  "description": "Shows open.spotify.com and Discord full screen in one page. Ctrl+I switches.",
+  "permissions": ["declarativeNetRequest", "tabs"],
+  "host_permissions": ["*://*.spotify.com/*", "*://*.discord.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Open Spotify + Discord" },
+  "commands": {
+    "switch-site": {
+      "suggested_key": { "default": "Ctrl+I", "mac": "MacCtrl+I" },
+      "description": "Switch between Spotify and Discord"
+    }
+  }
+}
